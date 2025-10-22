@@ -20,9 +20,9 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": false
-},
-  "workbench.sideBar.location": "right",
+    "source.fixAll.eslint": "never"
+  },
+  "workbench.sideBar.location": "left",
   "codetour.promptForWorkspaceTours": false,
   "codetour.showMarkers": false,
   "codetour.customTourDirectory": ".auth0/lab/guides"
